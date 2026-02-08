@@ -1,0 +1,41 @@
+#header-div {
+    background-color: #5a2e2e;
+    width: 100%;
+    height: 80px;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+}
+
+label {
+    margin-top: 15px;
+    margin-bottom: 4px;
+}
+
+input {
+    font-size: 15px;
+    outline: 0; 
+}
+
+select {
+    padding: 6px;
+}
+
+#form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 900px;
+    margin: 120px auto;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+}
+
+.botao {
+    margin-top: 15px;
+    width: fit-content;
+}
